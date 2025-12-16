@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Assistant Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <!-- Profile Picture -->
+    <img src="assets/Picture.png" alt="Profile Picture" class="profile-pic">
+
+    <h1>Elijah</h1>
+    <p>Efficient, Organized, and Ready to Help You with Administrative Tasks, Social Media, Research, and More.</p>
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Hire Me</button>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Services</h2>
+    <div class="services">
+      <div class="service-card"><i>📧</i><h3>Email Management</h3></div>
+      <div class="service-card"><i>📅</i><h3>Scheduling & Calendar</h3></div>
+      <div class="service-card"><i>💻</i><h3>Data Entry & Research</h3></div>
+      <div class="service-card"><i>📱</i><h3>Social Media Assistance</h3></div>
+      <div class="service-card"><i>🤝</i><h3>Customer Support</h3></div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <h3>Organization</h3>
+        <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+      </div>
+      <div class="skill">
+        <h3>Communication</h3>
+        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+      </div>
+      <div class="skill">
+        <h3>Technical Tools</h3>
+        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+      </div>
+      <div class="skill">
+        <h3>Time Management</h3>
+        <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="assets/project.jpg" alt="Project 1">
+        <div class="overlay">Project 1</div>
+      </div>
+      <div class="portfolio-item">
+        <img src="assets/project.jpg" alt="Project 2">
+        <div class="overlay">Project 2</div>
+      </div>
+      <div class="portfolio-item">
+        <img src="assets/project.jpg" alt="Project 3">
+        <div class="overlay">Project 3</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <h2>Reviews</h2>
+    <div class="testimonial-slider">
+      <div class="testimonial"><p>"He is extremely reliable and organized. Highly recommended!"</p><strong>- Juan D</strong></div>
+      <div class="testimonial"><p>"Professional, quick, and accurate. Made my workload so much easier."</p><strong>- Mich B</strong></div>
+      <div class="testimonial"><p>"Excellent communication and skills. Always ahead of deadlines."</p><strong>- Kath C</strong></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact & Resume</h2>
+    <div class="contact">
+      <p>Want a simple page like this?</p>
+      <p>Reach me via email:</p>
+      <a href="mailto:virtualassistant@example.com">elijahflores0715@gmail.com</a>
+      <br><br>
+      <a href="#" download="Virtual_Assistant_Resume.pdf">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Elijah Flores. All rights reserved.
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" title="Go to top">↑ Scroll up</button>
+
+  <!-- External JS -->
+  <script src="main.js"></script>
+</body>
+</html>
